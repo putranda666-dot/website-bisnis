@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NovaTech - Web Development Agency</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      color: #1f2937;
+      background: #f9fafb;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      z-index: 1000;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+      color: #2563eb;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #374151;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+      background: linear-gradient(135deg, #2563eb, #1e3a8a);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: #facc15;
+      color: black;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* SECTION */
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    /* SERVICES */
+    .services {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      width: 280px;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* PORTFOLIO */
+    .portfolio {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .box {
+      width: 250px;
+      height: 150px;
+      background: #e5e7eb;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #111827;
+      color: white;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* WHATSAPP BUTTON */
+    .wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* ANIMATION */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NovaTech</div>
+  <nav>
+    <a href="#services">Layanan</a>
+    <a href="#portfolio">Portofolio</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>Bangun Website Profesional Untuk Bisnis Anda</h1>
+    <p>Kami membuat website modern, cepat, dan siap meningkatkan penjualan Anda</p>
+    <a href="#contact" class="btn">Mulai Sekarang</a>
+  </div>
+</div>
+
+<section id="services">
+  <h2>Layanan Kami</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Website Bisnis</h3>
+      <p>Company profile profesional untuk brand Anda.</p>
+    </div>
+
+    <div class="card">
+      <h3>Landing Page</h3>
+      <p>Halaman penjualan untuk meningkatkan konversi.</p>
+    </div>
+
+    <div class="card">
+      <h3>Maintenance</h3>
+      <p>Perbaikan & update website secara berkala.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portofolio</h2>
+  <div class="portfolio">
+    <div class="box">Project 1</div>
+    <div class="box">Project 2</div>
+    <div class="box">Project 3</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Hubungi Kami</h2>
+  <p>Email: admin@novatech.com</p>
+  <p>WhatsApp: 08xxxxxxxxxx</p>
+</section>
+
+<footer>
+  <p>© 2026 NovaTech. All rights reserved.</p>
+</footer>
+
+<a class="wa" href="https://wa.me/628xxxxxxxxxx" target="_blank">
+  WA
+</a>
+
+</body>
+</html>
